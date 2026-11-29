@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /mk-admin-7f3c9
+Disallow: /api/
+
+Sitemap: https://supermarket-khaled.onrender.com/sitemap.xml
